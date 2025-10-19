@@ -24,7 +24,6 @@ A pesquisa linear percorre sequencialmente cada elemento da lista até encontrar
 
 ```bash
 python pesquisa.py
-Insira a lista de números separados por vírgula (exemplo: 10, 20, 30, 40).
 ```
 
 
